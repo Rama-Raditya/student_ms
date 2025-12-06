@@ -1,0 +1,14 @@
+# Keamanan folder uploads
+# Hanya izinkan akses ke file gambar
+
+<FilesMatch "\.(jpg|jpeg|png|gif)$">
+    Allow from all
+</FilesMatch>
+
+# Block akses ke file PHP dan script lainnya
+<FilesMatch "\.(php|phtml|php3|php4|php5|pl|py|jsp|asp|sh|cgi)$">
+    Deny from all
+</FilesMatch>
+
+# Disable directory listing
+Options -Indexes
